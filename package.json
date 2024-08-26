@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "node server.js",
-    "build": "npm install --force && ng build",
+    "start": "node init && node server.js",
+    "build": "node init && npm install --force && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
